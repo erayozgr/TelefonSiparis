@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TelefonSiparis" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/nokta_kirmizi</item>
+        <item name="android:colorPrimaryDark">@color/nokta_kirmizi_koyu</item>
+        <item name="android:colorAccent">@color/nokta_kirmizi</item>
+        <item name="android:windowBackground">@color/arka_plan</item>
+    </style>
+</resources>

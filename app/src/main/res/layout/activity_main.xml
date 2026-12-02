@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kok"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <!-- Başlık + sağ üstte ayarlar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="top"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NOKTA · ARAYAN NUMARA"
+                    android:textColor="@color/nokta_kirmizi"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.12" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/app_name"
+                    android:textColor="@color/yazi"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <ImageButton
+                android:id="@+id/ayarlarButonu"
+                android:layout_width="52dp"
+                android:layout_height="52dp"
+                android:background="@drawable/buton_ikincil"
+                android:contentDescription="Ayarlar"
+                android:padding="12dp"
+                android:scaleType="fitCenter"
+                android:src="@drawable/ic_ayarlar" />
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Dükkan telefonuna gelen aramalar, sitedeki sipariş panelinde müşteri bilgisiyle birlikte anında görünür."
+            android:textColor="@color/yazi_soluk"
+            android:textSize="15sp" />
+
+        <!-- Durum kartı -->
+        <LinearLayout
+            android:id="@+id/durumKarti"
+            style="@style/Kart"
+            android:layout_marginTop="18dp">
+
+            <TextView
+                android:id="@+id/durumBaslik"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yazi"
+                android:textSize="19sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/durumMetin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:textColor="@color/yazi_soluk"
+                android:textSize="14sp" />
+
+            <Button
+                android:id="@+id/dinlemeButonu"
+                style="@style/AnaButon"
+                android:layout_marginTop="14dp" />
+
+            <Button
+                android:id="@+id/ayarAcButonu"
+                style="@style/IkincilButon"
+                android:text="Ayarları aç"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/izinButonu"
+                style="@style/IkincilButon"
+                android:text="İzinleri ver"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/pilButonu"
+                style="@style/IkincilButon"
+                android:text="Pil kısıtlamasını kaldır"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- Gelen aramalar (sayfalı) -->
+        <LinearLayout
+            style="@style/Kart"
+            android:layout_marginTop="14dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/KartBaslik"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:text="Gelen aramalar" />
+
+                <Button
+                    android:id="@+id/temizleButonu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@android:color/transparent"
+                    android:minHeight="0dp"
+                    android:text="Temizle"
+                    android:textAllCaps="false"
+                    android:textColor="@color/nokta_kirmizi" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/aramaOzet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textColor="@color/yazi_soluk"
+                android:textSize="13sp" />
+
+            <LinearLayout
+                android:id="@+id/aramaListesi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical" />
+
+            <LinearLayout
+                android:id="@+id/sayfalama"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <Button
+                    android:id="@+id/oncekiButonu"
+                    style="@style/IkincilButon"
+                    android:layout_width="0dp"
+                    android:layout_marginTop="0dp"
+                    android:layout_weight="1"
+                    android:text="‹ Önceki" />
+
+                <TextView
+                    android:id="@+id/sayfaBilgi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:gravity="center"
+                    android:textColor="@color/yazi"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <Button
+                    android:id="@+id/sonrakiButonu"
+                    style="@style/IkincilButon"
+                    android:layout_width="0dp"
+                    android:layout_marginTop="0dp"
+                    android:layout_weight="1"
+                    android:text="Sonraki ›" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

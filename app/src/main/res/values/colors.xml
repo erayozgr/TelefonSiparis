@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="nokta_kirmizi">#FFA92532</color>
+    <color name="nokta_kirmizi_koyu">#FF7E1724</color>
+    <color name="arka_plan">#FFFFF9F7</color>
+    <color name="kart">#FFFFFFFF</color>
+    <color name="cizgi">#FFEEE2DF</color>
+    <color name="yazi">#FF282522</color>
+    <color name="yazi_soluk">#FF8A827E</color>
+    <color name="yesil">#FF3E7D4F</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

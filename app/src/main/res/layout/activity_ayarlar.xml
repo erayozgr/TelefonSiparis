@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Site bağlantısı ayarları: ana ekrandaki sağ üst ⚙ düğmesiyle açılır. -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/kok"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/geriButonu"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="@android:color/transparent"
+                android:contentDescription="Geri"
+                android:minWidth="0dp"
+                android:text="←"
+                android:textColor="@color/yazi"
+                android:textSize="24sp" />
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:text="Ayarlar"
+                android:textColor="@color/yazi"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Kart"
+            android:layout_marginTop="14dp">
+
+            <TextView
+                style="@style/KartBaslik"
+                android:text="Site bağlantısı" />
+
+            <TextView
+                style="@style/Etiket"
+                android:text="Site adresi" />
+
+            <EditText
+                android:id="@+id/sunucuGirdi"
+                style="@style/Girdi"
+                android:hint="https://noktafastfood.com"
+                android:inputType="textUri" />
+
+            <TextView
+                style="@style/Etiket"
+                android:text="Arayan numara anahtarı" />
+
+            <EditText
+                android:id="@+id/anahtarGirdi"
+                style="@style/Girdi"
+                android:hint="Sunucudaki NOKTA_CALLERID_TOKEN değeri"
+                android:inputType="textPassword" />
+
+            <TextView
+                style="@style/Etiket"
+                android:text="Bu telefonun adı" />
+
+            <EditText
+                android:id="@+id/cihazGirdi"
+                style="@style/Girdi"
+                android:hint="Örn. Dükkan telefonu"
+                android:inputType="textCapSentences" />
+
+            <Button
+                android:id="@+id/kaydetButonu"
+                style="@style/AnaButon"
+                android:layout_marginTop="16dp"
+                android:text="Kaydet" />
+
+            <Button
+                android:id="@+id/testButonu"
+                style="@style/IkincilButon"
+                android:text="Test araması gönder" />
+
+            <TextView
+                android:id="@+id/ayarMesaj"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:textColor="@color/yazi_soluk"
+                android:textSize="14sp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
